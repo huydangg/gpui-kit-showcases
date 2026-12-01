@@ -33,7 +33,9 @@ Open a diagram of a schema or database to see tables, columns and the relationsh
 
 ## Compare data and schemas
 
-Compare Data matches the rows of two tables, on the same or on different connections, by primary key or by key columns you choose. The result lists the rows that are different, only in the source and only in the target. Check the rows you want and preview, copy, save or open the statements that make the target match the source. Running them is done in one transaction after a review step. Schema Compare does the same for tables, views, indexes and keys.
+Compare Data matches the rows of two tables, on the same or on different connections, by primary key or by key columns you choose. The result lists the rows that are different, only in the source and only in the target. Check the rows you want and preview, copy, save or open the statements that make the target match the source, or run them after a review step. They run in one transaction; when a target table uses a storage engine that cannot roll back, such as MyISAM, tablex warns before anything runs.
+
+Schema Compare lists the differences in tables, views, indexes and keys and gives the statements that make the target schema match. PostgreSQL, SQL Server, SQLite and DuckDB apply them in one transaction. MySQL, MariaDB and ClickHouse cannot roll back schema changes, so there the statements run one at a time and the ones that ran before a failure stay applied.
 
 ![Compare Data listing different rows and rows only in the source or the target](preview3.png)
 
