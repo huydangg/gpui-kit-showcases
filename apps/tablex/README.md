@@ -1,6 +1,6 @@
 # tablex
 
-tablex is a fast, native database client written in Rust with GPUI and GPUI Kit. It is one app for macOS, Windows and Linux that brings browsing, querying, editing and comparing data into a single workspace, and it is built to stay responsive on large tables. Results travel as Apache Arrow from the database driver to a virtualized grid, so scrolling stays smooth.
+tablex is a fast, native, cross-platform database client written in Rust with GPUI and GPUI Kit. It is one app for macOS, Windows and Linux that brings browsing, querying, editing and comparing data into a single workspace, and it is built to stay responsive on large tables. Results travel as Apache Arrow from the database driver to a virtualized grid, so scrolling stays smooth.
 
 The macOS build is the primary one; the Windows and Linux builds are previews.
 

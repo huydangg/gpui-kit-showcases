@@ -2,7 +2,7 @@
   "id": "tablex",
   "name": "tablex",
   "author": "tablex-org",
-  "description": "A fast, native database client written in Rust with GPUI and GPUI Kit. Browse, query and edit PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, ClickHouse, MongoDB and Redis in one app, with a virtualized data grid, SQL and MongoDB editors, diagrams and data compare.",
+  "description": "A fast, native, cross-platform database client written in Rust with GPUI and GPUI Kit. Browse, query and edit PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, ClickHouse, MongoDB and Redis, with a virtualized data grid, SQL and MongoDB editors, diagrams and data compare.",
   "category": "dev",
   "platforms": [
     "macOS",
