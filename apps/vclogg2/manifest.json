@@ -1,0 +1,21 @@
+{
+  "id": "vclogg2",
+  "name": "VCLogg2",
+  "author": "zhaiyanqi",
+  "description": "A high-performance desktop log viewer and search tool for large files, featuring background indexing, regex and keyword search across files or directories, multiple result sets, custom highlighting, live tailing, and streaming export.",
+  "category": "dev",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "website": "https://zhaiyanqi.github.io/vclogg2/",
+  "source": "https://github.com/zhaiyanqi/vclogg2",
+  "publishedAt": "2026-12-01T16:15:00Z",
+  "previews": [
+    "preview0.png",
+    "preview1.png"
+  ],
+  "stars": 4,
+  "starsUpdatedAt": "2026-12-01T16:27:30.285Z"
+}
